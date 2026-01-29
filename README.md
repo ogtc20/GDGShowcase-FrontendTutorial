@@ -1,4 +1,4 @@
-# Getting Started with Create React App
+# GDG Showcase - Frontend with React and TypeScript
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
